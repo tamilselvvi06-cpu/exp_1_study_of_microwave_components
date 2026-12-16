@@ -1,9 +1,6 @@
 # exp_1_study_of_microwave_components
 
-# Experiment 1 — Study of Microwave Components and Instruments 
-
----
-
+# Experiment 1 — Study of Microwave Components and Instruments
 ## Aim
 
 To become familiar with the microwave components and instruments available in the laboratory.
@@ -33,7 +30,6 @@ Klystron power supply, Gunn power supply, VSWR meter, power meter, slotted secti
 A microwave test bench is an assembly of microwave components held together by nuts and bolts. A microwave source (oscillator) sits at one end; the generated waves travel down a waveguide through the various components so that the propagation of the waves and their interaction/processing by each component can be observed.
 
 ---
-
 ## 1. Klystron Power Supply
 
 <img width="271" height="215" alt="image" src="https://github.com/user-attachments/assets/3f1f0c79-da13-4824-a32c-5945c0f3e361" />
@@ -59,14 +55,11 @@ Once the electrons give up their kinetic energy to the oscillatory field, the sp
 <img width="242" height="238" alt="image" src="https://github.com/user-attachments/assets/8a350772-9008-4070-bf80-2dcf1aab02d3" />
 
 A two-port device that transmits microwave/RF power in one direction only. Together with the attenuator it stops reflected power from reaching the oscillator and pulling the cavity or Gunn diode off tune when the load impedance is varied. An ideal isolator passes all power from port 1 to port 2 while absorbing all power entering port 2.
-
 It is a non-reciprocal device with a non-symmetric scattering matrix:
-
 ```
       | 0  0 |
 S =   | 1  0 |
 ```
-
 Non-reciprocity requires a non-reciprocal material — at microwave frequencies invariably a ferrite biased by a static magnetic field. The ferrite is placed so the microwave signal presents it with a rotating magnetic field whose rotation axis is aligned with the bias field; the ferrite responds differently to the two senses of rotation, so signals travelling in opposite directions are treated differently (phase-shifted, displaced or absorbed).
 
 ## 4. Circulator
@@ -80,13 +73,9 @@ Clockwise circulator
 Counter-clockwise circulator 
 
 <img width="362" height="214" alt="image" src="https://github.com/user-attachments/assets/e23ec8be-3c61-47ea-a1a4-0b22d5b90f8b" />
-
-
-
 ## 5. Attenuator
 
 <img width="247" height="208" alt="image" src="https://github.com/user-attachments/assets/771123ea-bafb-4292-9bed-3db7e9f371e7" />
-
 Attenuators adjust the power flowing in a waveguide and come in fixed, variable and rotary-vane types.
 
 * **Fixed** — any fixed attenuation between 3 dB and 40 dB, calibrated over a frequency band.
@@ -95,8 +84,6 @@ Attenuators adjust the power flowing in a waveguide and come in fixed, variable 
 ## 6. Direct Reading Frequency Meter
 
 <img width="226" height="214" alt="image" src="https://github.com/user-attachments/assets/40eb7f15-e14a-4367-b1d5-69671e66b066" />
-
-
 A cylindrical cavity resonator with a variable short-circuit termination. The shorting plunger changes the cavity length and hence its resonant frequency. Readout is through long spiral dials with an overall accuracy of about 0.17 % (including dial calibration). The cavity produces a "suck-out" in the frequency response, so the knob is turned until a dip is observed in the output.
 
 ## 7. Slotted Line Section with Probe Carriage
@@ -168,14 +155,11 @@ where **A** is the aperture area (mouth of the reflector), **d** the reflector d
 
 <img width="252" height="246" alt="image" src="https://github.com/user-attachments/assets/cf494478-1040-4995-8977-bb0d28116eae" />
 
-
 A combination of E- and H-plane tees. Arm 3 forms an H-plane tee with arms 1 and 2; arm 4 forms an E-plane tee with arms 1 and 2. Arms 1 and 2 are the side or collinear arms. Port 3 is the H-plane port (sum port, P-port); port 4 is the E-plane port (difference port, Δ or S-port).
 
 A signal injected into the H-plane port divides equally and **in phase** between ports 1 and 2. A signal injected into the E-plane port divides equally but **180° out of phase**. Signals fed into ports 1 and 2 add at the H-plane port and subtract at the E-plane port. The ideal scattering matrix is:
 
 <img width="603" height="213" alt="image" src="https://github.com/user-attachments/assets/077a236c-8386-459c-aaea-9ad9211bc2ac" />
-
-
 
 ## 12. E and H Plane Tee
 
@@ -205,8 +189,6 @@ A short section of waveguide with a probe transition to coax mounted on the broa
 4. Note the facilities provided and the limitations of the equipment, if any.
 5. Know the initial settings of the controls before switching on the supply.
 6. Note the precautions to be taken while carrying out measurements.
-
-
 
 ## Observation
 
